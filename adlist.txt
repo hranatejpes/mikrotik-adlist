@@ -1,3 +1,4 @@
+
 0.0.0.0 ad-assets.futurecdn.net
 0.0.0.0 ck.getcookiestxt.com
 0.0.0.0 eu1.clevertap-prod.com
@@ -631,6 +632,18 @@
 0.0.0.0 adspaces.ero-apaces.ero-advertising.com
 0.0.0.0 www.adspaces.ero-apaces.ero-advertising.com
 0.0.0.0 ers.ero-advertising.com
+0.0.0.0 xvideos.com
+0.0.0.0 www.xvideos.com
+0.0.0.0 xhamster.com
+0.0.0.0 www.xhamster.com
+0.0.0.0 fuq.com
+0.0.0.0 www.fuq.com
+0.0.0.0 eporner.com
+0.0.0.0 www.eporner.com
+0.0.0.0 pornuj.cz
+0.0.0.0 www.pornuj.cz
+0.0.0.0 xnxx.com
+0.0.0.0 www.xnxx.com
 0.0.0.0 www.ers.ero-advertising.com
 0.0.0.0 es.ero-advertising.com
 0.0.0.0 www.es.ero-advertising.com
